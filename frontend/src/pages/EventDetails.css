@@ -1,0 +1,90 @@
+.event-details {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.event-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.event-header h1 {
+  font-size: 36px;
+  color: #2c3e50;
+}
+
+.event-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.info-item {
+  padding: 10px;
+}
+
+.info-item strong {
+  display: block;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.event-section {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.event-section h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background: #3498db;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+.event-section ul {
+  padding-left: 20px;
+}
+
+.event-section ul li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.prizes p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.event-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.event-actions .btn {
+  padding: 12px 30px;
+  font-size: 16px;
+}
